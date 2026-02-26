@@ -1,0 +1,27 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# MacOS hidden files
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Large External Binaries
+ffmpeg.exe
+ffprobe.exe
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Downloaded files
+*.m4a
+*.webm
+*.jpg
+*.webp
+*.part
